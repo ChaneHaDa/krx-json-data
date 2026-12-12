@@ -7,12 +7,12 @@ import time
 from datetime import datetime, timedelta
 import sys
 
-BASE_URL = "https://apis.data.go.kr/1160100/service/GetMarketIndexInfoService"
+BASE_URL = "https://apis.data.go.kr/1160100/GetMarketIndexInfoService_V2"
 # (connect, read) 초. 없으면 무응답 서버에서 무한 대기한다.
 REQUEST_TIMEOUT = (10, 60)
-STOCK_BASE_URL = BASE_URL + "/getStockMarketIndex"
-BOND_BASE_URL = BASE_URL + "/getBondMarketIndex"
-DP_BASE_URL = BASE_URL + "/getDerivationProductMarketIndex"
+STOCK_BASE_URL = BASE_URL + "/getStockMarketIndex_V2"
+BOND_BASE_URL = BASE_URL + "/getBondMarketIndex_V2"
+DP_BASE_URL = BASE_URL + "/getDerivationProductMarketIndex_V2"
 
 
 def savedata(date, file_paths, url):

@@ -9,34 +9,34 @@ import time
 from datetime import datetime, timedelta
 import sys
 
-BASE_URL = "https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService"
-BASE_URLE = "https://apis.data.go.kr/1160100/service/GetSecuritiesProductInfoService"
+BASE_URL = "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2"
+BASE_URLE = "https://apis.data.go.kr/1160100/GetSecuritiesProductInfoService_V2"
 # (connect, read) 초. 없으면 무응답 서버에서 무한 대기한다.
 REQUEST_TIMEOUT = (10, 60)
 STOCK_BASE_URL = (
     BASE_URL
-    + "/getStockPriceInfo"
+    + "/getStockPriceInfo_V2"
     + "?serviceKey="
     + config.API_KEY
     + "&numOfRows=10000&resultType=json&basDt="
 )
 ETF_BASE_URL = (
     BASE_URLE
-    + "/getETFPriceInfo"
+    + "/getETFPriceInfo_V2"
     + "?serviceKey="
     + config.API_KEY
     + "&numOfRows=10000&resultType=json&basDt="
 )
 ELW_BASE_URL = (
     BASE_URLE
-    + "/getELWPriceInfo"
+    + "/getELWPriceInfo_V2"
     + "?serviceKey="
     + config.API_KEY
     + "&numOfRows=10000&resultType=json&basDt="
 )
 ETN_BASE_URL = (
     BASE_URLE
-    + "/getETNPriceInfo"
+    + "/getETNPriceInfo_V2"
     + "?serviceKey="
     + config.API_KEY
     + "&numOfRows=10000&resultType=json&basDt="
